@@ -18,4 +18,5 @@
 * [CAPT-Overview](https://docs.google.com/presentation/d/1qL_MISglMt6cvn7QYgwKVuX5IC7yzi1SOVfk-lk7EH4/edit#slide=id.g41327d7517_0_22)
 * [Nan's Projects](https://docs.google.com/spreadsheets/d/1VjLdA9EVAefD4sAvgNwqnoCeunnX_tDSVJCYm2k2H2w/edit#gid=0)
 * [CCP Log](https://docs.google.com/spreadsheets/d/1GjbuYHj-SzaRTOpKKPsOUEwmtZkXQIdY5GuK1gGRqg4/edit#gid=20265754)
+* [HF variable output spreadsheet](https://docs.google.com/spreadsheets/d/1BsDF22YoeA0zWazkolduZp18RmZYA7OEOE-bIV-PP9E/edit#gid=371873807)
 
