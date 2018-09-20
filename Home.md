@@ -15,4 +15,5 @@
 * [Timing Tables](https://docs.google.com/spreadsheets/d/1bQgRzWvqVqA1YU_lHj5l6h6HF7aBdLhfLbNZkc8K_O0/edit#gid=0)
 * [Resolution comparison](https://docs.google.com/presentation/d/1z40oTBnBZYkSyneTC6fC64c2f77o8V97amXJhhABwho/edit#slide=id.g41327d7517_0_22)
 * [CAPT-Overview](https://docs.google.com/presentation/d/1qL_MISglMt6cvn7QYgwKVuX5IC7yzi1SOVfk-lk7EH4/edit#slide=id.g41327d7517_0_22)
+* [Nan's Projects](https://docs.google.com/spreadsheets/d/1VjLdA9EVAefD4sAvgNwqnoCeunnX_tDSVJCYm2k2H2w/edit#gid=0)
 
