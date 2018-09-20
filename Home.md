@@ -21,4 +21,5 @@
 * [CCP Log](https://docs.google.com/spreadsheets/d/1GjbuYHj-SzaRTOpKKPsOUEwmtZkXQIdY5GuK1gGRqg4/edit#gid=20265754)
 * [HF variable output spreadsheet](https://docs.google.com/spreadsheets/d/1BsDF22YoeA0zWazkolduZp18RmZYA7OEOE-bIV-PP9E/edit#gid=371873807)
 * [Simulations csv](https://docs.google.com/spreadsheets/d/1ZyqjAM535z-LWE5-5tOtpY5jak6JgsxTDawCHWHDBVw/edit#gid=968276287)
+* [Jupyter notebooks on cheyenne](https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne/software/jupyter-and-ipython)
 
